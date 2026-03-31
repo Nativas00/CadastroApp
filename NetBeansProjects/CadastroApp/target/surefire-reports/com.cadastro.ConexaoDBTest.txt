@@ -1,0 +1,19 @@
+-------------------------------------------------------------------------------
+Test set: com.cadastro.ConexaoDBTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.286 s <<< FAILURE! -- in com.cadastro.ConexaoDBTest
+com.cadastro.ConexaoDBTest.testConexaoComFalha -- Time elapsed: 0.010 s <<< ERROR!
+java.lang.RuntimeException: Erro ao alterar campo 'URL': Can not set static final java.lang.String field com.cadastro.database.ConexaoDB.URL to java.lang.String
+	at com.cadastro.ConexaoDBTest.alterarCampoPrivado(ConexaoDBTest.java:86)
+	at com.cadastro.ConexaoDBTest.testConexaoComFalha(ConexaoDBTest.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: java.lang.IllegalAccessException: Can not set static final java.lang.String field com.cadastro.database.ConexaoDB.URL to java.lang.String
+	at java.base/jdk.internal.reflect.FieldAccessorImpl.throwFinalFieldIllegalAccessException(FieldAccessorImpl.java:132)
+	at java.base/jdk.internal.reflect.FieldAccessorImpl.throwFinalFieldIllegalAccessException(FieldAccessorImpl.java:136)
+	at java.base/jdk.internal.reflect.MethodHandleObjectFieldAccessorImpl.set(MethodHandleObjectFieldAccessorImpl.java:103)
+	at java.base/java.lang.reflect.Field.set(Field.java:832)
+	at com.cadastro.ConexaoDBTest.alterarCampoPrivado(ConexaoDBTest.java:84)
+	... 4 more
+

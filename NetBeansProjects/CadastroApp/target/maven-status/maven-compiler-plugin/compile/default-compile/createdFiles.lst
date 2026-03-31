@@ -1,0 +1,6 @@
+com\cadastro\model\Usuario.class
+com\cadastro\dao\UsuarioDAO.class
+com\cadastro\view\TelaCadastro.class
+com\cadastro\database\ConexaoDB.class
+com\cadastro\view\TelaCadastro$2.class
+com\cadastro\view\TelaCadastro$1.class
